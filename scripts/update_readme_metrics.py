@@ -217,6 +217,9 @@ def stat_block(metrics: dict[str, Any]) -> str:
 
 
 def language_block(language_sizes: dict[str, int]) -> str:
+    language_sizes = {
+        name: size for name, size in language_sizes.items() if name != "Shell"
+    }
     total = sum(language_sizes.values())
     if total == 0:
         return f"none         {bar(0)}   0.00%"
