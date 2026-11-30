@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Update the profile README metrics block from GitHub GraphQL data."""
+"""Update the profile README metrics block from GitHub GraphQL data"""
 
 from __future__ import annotations
 
