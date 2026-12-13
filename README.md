@@ -9,7 +9,7 @@ No bloat. No over-engineering. Few dependencies.
 <pre>
 Stars                  6
 Commits              209
-Commits (last 365d)  198
+Commits (last 365d)  196
 Merged PRs             0
 </pre>
 </td>
@@ -30,5 +30,5 @@ CSS         [░░░░░░░░░░░░░░░░░░░░]   0.4
 </tr>
 </table>
 
-<sub>Last updated: 2026-12-12</sub>
+<sub>Last updated: 2026-12-13</sub>
 <!-- profile-metrics:end -->
