@@ -9,7 +9,7 @@ No bloat. No over-engineering. Few dependencies.
 <pre>
 Stars                  7
 Commits              210
-Commits (last 365d)  193
+Commits (last 365d)  191
 Merged PRs             0
 </pre>
 </td>
@@ -30,5 +30,5 @@ Makefile    [░░░░░░░░░░░░░░░░░░░░]   0.3
 </tr>
 </table>
 
-<sub>Last updated: 2026-12-24</sub>
+<sub>Last updated: 2026-12-25</sub>
 <!-- profile-metrics:end -->
